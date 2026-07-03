@@ -222,7 +222,7 @@ const SVG_LEAF='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strok
 const SVG_COPY='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>';
 const SVG_INFO='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>';
 function esc(t){const d=document.createElement("div");d.textContent=t;return d.innerHTML;}
-function srcLabel(s){return /dm/i.test(s||"")?"From a DM":"From the comments";}
+function srcLabel(s){s=(s||"").toLowerCase();return /dm/.test(s)?"From a DM":/web/.test(s)?"From the website":"From the comments";}
 function bandText(b){return b==="strong"?"Strong match":b==="good"?"Good match":"Closest match";}
 
 function renderAnswer(query,r){
@@ -231,7 +231,7 @@ function renderAnswer(query,r){
   let html=`<div class="answer-card${soft?' soft':''}"><div class="answer-top${soft?' soft':''}"></div><div class="answer-body">
     <div class="answer-meta">
       <span class="pill topic">${esc(top.topic)}</span>
-      <span class="pill src">${srcLabel(top.source)} · ${esc(top.date||"")}</span>
+      <span class="pill src">${srcLabel(top.source)}${top.date?" · "+esc(top.date):""}</span>
       <span class="conf" title="How closely this matches a real past answer">${bandText(r.band)}
         <span class="conf-bar"><span class="conf-fill${soft?' soft':''}" style="width:${Math.max(16,Math.round(r.C*100))}%"></span></span>
       </span>

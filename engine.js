@@ -218,6 +218,9 @@
       } else {
         combined = 0.7 * lexN + 0.3 * lexStrong;
       }
+      // prefer the ranch's real comment/DM voice over website copy on close matches;
+      // website answers still win when they're clearly the better fit (gap questions).
+      if ((p.source || "").toLowerCase().indexOf("web") < 0) combined += 0.03;
       return Object.assign({}, p, { _lexN: lexN, _lexStrong: lexStrong, _sem: semS, _combined: combined });
     }).filter(function (r) { return r._combined > 0 || r._sem > 0.05; })
       .sort(function (a, b) { return b._combined - a._combined; });
