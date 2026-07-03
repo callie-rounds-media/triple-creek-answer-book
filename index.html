@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Triple Creek Ranch — Guest Answers</title>
+<meta name="description" content="A searchable library of the real answers Triple Creek Ranch has given guests in comments and DMs over the past year." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2333463a'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='16' fill='%23c9a877' text-anchor='middle'%3ECR%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#f4efe6; --bg-soft:#efe8db; --card:#fffdf9;
+    --ink:#2b2823; --ink-dim:#726b5f; --ink-muted:#a89f90;
+    --line:#e7ded0; --line-soft:#efe8db;
+    --pine:#33463a; --pine-tint:rgba(51,70,58,.08); --pine-tint-2:rgba(51,70,58,.14);
+    --gold:#a67c4f; --amber:#b98a3e;
+    --shadow-sm:0 1px 3px rgba(43,40,35,.05);
+    --shadow-md:0 10px 30px rgba(43,40,35,.08);
+    --shadow-lg:0 24px 60px rgba(43,40,35,.12);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var(--ink);
+    -webkit-font-smoothing:antialiased;line-height:1.5;min-height:100vh}
+  ::selection{background:var(--pine-tint-2)}
+  ::-webkit-scrollbar{width:9px;height:9px}
+  ::-webkit-scrollbar-thumb{background:var(--line);border-radius:9px;border:2px solid var(--bg)}
+  ::-webkit-scrollbar-thumb:hover{background:var(--ink-muted)}
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px}
+
+  header{padding:34px 0 0}
+  .brandrow{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .brand{display:flex;align-items:center;gap:13px}
+  .monogram{width:42px;height:42px;border-radius:50%;border:1.5px solid var(--gold);
+    display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;
+    font-weight:600;font-size:16px;color:var(--gold);letter-spacing:.5px;flex-shrink:0}
+  .brand-name{font-family:'Fraunces',serif;font-weight:600;font-size:16px;letter-spacing:.2px;line-height:1.15}
+  .brand-sub{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--ink-muted);margin-top:2px}
+  .status{font-size:11px;color:var(--ink-dim);display:flex;align-items:center;gap:7px;white-space:nowrap}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--ink-muted);transition:.3s}
+  .dot.loading{background:var(--amber);animation:pulse 1.2s ease-in-out infinite}
+  .dot.ready{background:var(--pine);box-shadow:0 0 0 3px var(--pine-tint)}
+  @keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}
+
+  .hero{padding:56px 0 30px;text-align:center}
+  .hero h1{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(34px,6vw,52px);
+    line-height:1.02;letter-spacing:-.5px}
+  .hero h1 em{font-style:italic;color:var(--pine)}
+  .hero p{margin:18px auto 0;max-width:452px;font-size:16px;color:var(--ink-dim);font-weight:300;line-height:1.55}
+
+  .ask{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow-md);padding:8px;position:relative}
+  .ask.drag{border-color:var(--pine);box-shadow:0 0 0 4px var(--pine-tint),var(--shadow-md)}
+  .ask textarea{width:100%;border:0;background:transparent;resize:none;font-family:'Inter',sans-serif;
+    font-size:17px;color:var(--ink);padding:18px 18px 6px;line-height:1.5;min-height:60px}
+  .ask textarea::placeholder{color:var(--ink-muted)}
+  .ask textarea:focus{outline:none}
+  .askbar{display:flex;align-items:center;justify-content:space-between;padding:6px 10px 8px 14px;gap:12px}
+  .iconbtn{display:inline-flex;align-items:center;gap:7px;background:transparent;border:0;cursor:pointer;
+    color:var(--ink-dim);font-family:inherit;font-size:12.5px;font-weight:500;padding:8px 10px;border-radius:9px;transition:all .15s ease}
+  .iconbtn:hover{background:var(--bg-soft);color:var(--ink)}
+  .iconbtn svg{width:16px;height:16px}
+  .askbtn{display:inline-flex;align-items:center;gap:9px;background:var(--pine);color:#f4efe6;border:0;cursor:pointer;
+    font-family:inherit;font-size:14px;font-weight:500;letter-spacing:.2px;padding:12px 22px;border-radius:11px;
+    transition:all .18s ease;box-shadow:0 1px 2px rgba(43,40,35,.12)}
+  .askbtn:hover{background:#293a30;transform:translateY(-1px);box-shadow:var(--shadow-md)}
+  .askbtn:active{transform:translateY(0)}
+  .askbtn svg{width:15px;height:15px}
+  .ocr-note{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--ink-dim);padding:0 14px 12px;animation:rise .3s ease}
+  .ocr-note svg{width:14px;height:14px;color:var(--pine)}
+
+  .examples{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:20px}
+  .examples-label{width:100%;text-align:center;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--ink-muted);margin-bottom:2px}
+  .chip{background:transparent;border:1px solid var(--line);color:var(--ink-dim);font-family:inherit;font-size:12.5px;
+    padding:8px 14px;border-radius:20px;cursor:pointer;transition:all .15s ease}
+  .chip:hover{border-color:var(--pine);color:var(--pine);background:var(--pine-tint)}
+
+  #result{margin-top:26px}
+  .hidden{display:none}
+  .thinking{display:flex;align-items:center;gap:12px;justify-content:center;padding:34px;color:var(--ink-dim);font-size:14px}
+  .spinner{width:18px;height:18px;border:2px solid var(--line);border-top-color:var(--pine);border-radius:50%;animation:spin .7s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+
+  .answer-card{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow-lg);
+    overflow:hidden;animation:rise .4s cubic-bezier(.2,.7,.3,1)}
+  .answer-card.soft{box-shadow:var(--shadow-md);opacity:.98}
+  .answer-top{height:4px;background:linear-gradient(90deg,var(--gold),#c9a877)}
+  .answer-top.soft{background:linear-gradient(90deg,#cbb48f,#d9cbb0)}
+  .answer-body{padding:26px 30px 24px}
+  .answer-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+  .pill{font-size:11px;letter-spacing:.4px;font-weight:500;padding:5px 11px;border-radius:20px;text-transform:capitalize}
+  .pill.topic{background:var(--pine-tint);color:var(--pine)}
+  .pill.src{background:var(--bg-soft);color:var(--ink-dim);text-transform:none}
+  .conf{margin-left:auto;display:flex;align-items:center;gap:7px;font-size:11.5px;color:var(--ink-dim)}
+  .conf-bar{width:46px;height:5px;border-radius:5px;background:var(--line);overflow:hidden}
+  .conf-fill{height:100%;border-radius:5px;background:var(--pine);transition:width .4s ease}
+  .conf-fill.soft{background:var(--amber)}
+  .answer-q{font-size:13px;color:var(--ink-muted);margin-bottom:10px;font-weight:500}
+  .answer-text{font-family:'Fraunces',serif;font-size:21px;line-height:1.5;color:var(--ink);font-weight:400;letter-spacing:-.1px}
+  .hedge{margin-bottom:14px;font-size:12.5px;color:var(--amber);display:flex;align-items:center;gap:7px;
+    background:rgba(185,138,62,.09);padding:9px 12px;border-radius:10px}
+  .hedge svg{width:14px;height:14px;flex-shrink:0}
+  .answer-foot{margin-top:20px;padding-top:16px;border-top:1px solid var(--line-soft);
+    display:flex;align-items:center;gap:8px;font-size:12px;color:var(--ink-muted)}
+  .answer-foot svg{width:14px;height:14px;color:var(--gold)}
+  .copybtn{margin-left:auto;background:transparent;border:1px solid var(--line);color:var(--ink-dim);
+    font-family:inherit;font-size:12px;padding:7px 13px;border-radius:9px;cursor:pointer;transition:all .15s ease;
+    display:inline-flex;align-items:center;gap:6px}
+  .copybtn:hover{border-color:var(--pine);color:var(--pine)}
+  .copybtn svg{width:13px;height:13px}
+
+  .related{margin-top:22px}
+  .related-label{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--ink-muted);margin-bottom:12px;padding-left:2px}
+  .rel-item{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:15px 18px;margin-bottom:10px;cursor:pointer;transition:all .16s ease}
+  .rel-item:hover{border-color:var(--pine);transform:translateY(-1px);box-shadow:var(--shadow-sm)}
+  .rel-q{font-size:14px;font-weight:500;color:var(--ink);margin-bottom:5px}
+  .rel-a{font-size:13px;color:var(--ink-dim);line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
+  .nomatch{background:var(--card);border:1px dashed var(--line);border-radius:16px;padding:30px 28px;text-align:center;animation:rise .35s ease}
+  .nomatch .big{font-family:'Fraunces',serif;font-size:20px;color:var(--ink);margin-bottom:7px}
+  .nomatch .sub{font-size:13.5px;color:var(--ink-dim);max-width:420px;margin:0 auto 4px;line-height:1.55}
+
+  /* browse library */
+  .browse{margin-top:44px;border-top:1px solid var(--line);padding-top:26px}
+  .browse-head{display:flex;align-items:center;justify-content:space-between;cursor:pointer;user-select:none}
+  .browse-head h3{font-family:'Fraunces',serif;font-weight:600;font-size:17px;color:var(--ink)}
+  .browse-head .chev{width:18px;height:18px;color:var(--ink-muted);transition:transform .25s ease}
+  .browse.open .chev{transform:rotate(180deg)}
+  .browse-body{display:none;margin-top:18px}
+  .browse.open .browse-body{display:block;animation:rise .3s ease}
+  .browse-list{display:grid;gap:8px}
+  .b-item{background:var(--card);border:1px solid var(--line-soft);border-radius:11px;padding:13px 16px;cursor:pointer;transition:all .15s ease}
+  .b-item:hover{border-color:var(--pine);background:var(--pine-tint)}
+  .b-item .bq{font-size:13.5px;color:var(--ink);font-weight:500}
+  .b-item .bt{font-size:11px;color:var(--ink-muted);margin-top:2px;text-transform:capitalize}
+
+  footer{text-align:center;padding:50px 0 40px;color:var(--ink-muted);font-size:11.5px;line-height:1.7}
+  footer a{color:var(--ink-dim);text-decoration:none;border-bottom:1px solid var(--line)}
+  footer a:hover{color:var(--pine)}
+  input[type=file]{display:none}
+
+  .dot.klex{background:var(--gold);box-shadow:0 0 0 3px rgba(166,124,79,.14)}
+  .firstload{margin:14px auto 0;max-width:452px;text-align:center;font-size:12px;color:var(--ink-dim);
+    background:var(--pine-tint);border-radius:10px;padding:9px 14px;line-height:1.5}
+  .shake{animation:shake .34s ease}
+  @keyframes shake{10%,90%{transform:translateX(-1px)}30%,70%{transform:translateX(3px)}50%{transform:translateX(-5px)}}
+  .ask:focus-within{border-color:var(--pine);box-shadow:0 0 0 3px var(--pine-tint),var(--shadow-md)}
+  .chip:focus-visible,.iconbtn:focus-visible,.copybtn:focus-visible,.rel-item:focus-visible,.b-item:focus-visible,.browse-head:focus-visible{outline:2px solid var(--pine);outline-offset:2px}
+  .askbtn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+  @media(max-width:560px){
+    .hero{padding:40px 0 22px}
+    .answer-body{padding:22px 20px}
+    .answer-text{font-size:19px}
+    .brand-sub{display:none}
+    .status{font-size:10.5px}
+    .answer-meta .conf{margin-left:0;width:100%;order:3}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brandrow">
+        <div class="brand">
+          <div class="monogram">CR</div>
+          <div>
+            <div class="brand-name">Triple Creek Ranch</div>
+            <div class="brand-sub">Guest Answers</div>
+          </div>
+        </div>
+        <div class="status"><span class="dot" id="statusDot"></span><span class="txt" id="statusText">starting…</span></div>
+      </div>
+    </header>
+
+    <section class="hero">
+      <h1>The Triple Creek <em>answer book</em></h1>
+      <p>A searchable library of the real answers Triple Creek has given guests in comments and DMs over the past year.</p>
+    </section>
+
+    <div class="ask" id="askCard">
+      <textarea id="q" rows="2" placeholder="Type a guest's question here…"></textarea>
+      <div class="askbar">
+        <button class="iconbtn" id="uploadBtn" title="Upload a screenshot of a comment">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+          Screenshot
+        </button>
+        <button class="askbtn" id="askBtn">
+          Ask Triple Creek
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </button>
+      </div>
+      <div class="ocr-note hidden" id="ocrNote">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+        <span id="ocrText">Reading screenshot…</span>
+      </div>
+    </div>
+    <input type="file" id="fileInput" accept="image/*" />
+
+    <div class="firstload hidden" id="firstload">Getting set up — this takes a few seconds the first time you open it. You can start typing now.</div>
+
+    <div class="examples" id="examples"><span class="examples-label">Try one</span></div>
+
+    <div id="result"></div>
+  </div>
+
+  <footer>
+    Trained on Triple Creek Ranch's own guest replies · answers reflect real past conversations.<br/>
+    A working demo built by <a href="https://www.instagram.com/callie.rounds" target="_blank" rel="noopener">Callie Rounds</a>.
+  </footer>
+
+<script src="engine.js"></script>
+<script src="semantic.js"></script>
+<script>
+const $=s=>document.querySelector(s);
+const result=$("#result");
+let DATA=null, lastQuery="", semReady=false;
+
+const SVG_LEAF='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6"/></svg>';
+const SVG_COPY='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>';
+const SVG_INFO='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>';
+function esc(t){const d=document.createElement("div");d.textContent=t;return d.innerHTML;}
+function srcLabel(s){return /dm/i.test(s||"")?"From a DM":"From the comments";}
+function bandText(b){return b==="strong"?"Strong match":b==="good"?"Good match":"Closest match";}
+
+function renderAnswer(query,r){
+  const top=r.top, soft=(r.band==="closest");
+  const rel=r.results.slice(1).filter(x=>x._sem>0.34||x._lexStrong>=0.5).slice(0,3);
+  let html=`<div class="answer-card${soft?' soft':''}"><div class="answer-top${soft?' soft':''}"></div><div class="answer-body">
+    <div class="answer-meta">
+      <span class="pill topic">${esc(top.topic)}</span>
+      <span class="pill src">${srcLabel(top.source)} · ${esc(top.date||"")}</span>
+      <span class="conf" title="How closely this matches a real past answer">${bandText(r.band)}
+        <span class="conf-bar"><span class="conf-fill${soft?' soft':''}" style="width:${Math.max(16,Math.round(r.C*100))}%"></span></span>
+      </span>
+    </div>`;
+  if(soft) html+=`<div class="hedge">${SVG_INFO}<span>Closest answer I could find. It may not be exactly what they asked, double-check before sending.</span></div>`;
+  html+=`<div class="answer-q">You asked · “${esc(query.length>130?query.slice(0,130)+"…":query)}”</div>
+    <div class="answer-text">${esc(top.answer)}</div>
+    <div class="answer-foot">${SVG_LEAF}<span>Answered the way Triple Creek's team actually replies</span>
+      <button class="copybtn" id="copyBtn">${SVG_COPY} Copy</button>
+    </div></div></div>`;
+  if(rel.length){
+    html+=`<div class="related"><div class="related-label">Related answers</div>`;
+    rel.forEach(x=>{html+=`<div class="rel-item" data-i="${x._i}"><div class="rel-q">${esc(x.question)}</div><div class="rel-a">${esc(x.answer)}</div></div>`;});
+    html+=`</div>`;
+  }
+  result.innerHTML=html;
+  wireResult(top);
+}
+
+function renderNoMatch(query,r){
+  const closest=r.top;
+  let html=`<div class="nomatch"><div class="big">No close match on file yet</div>
+    <div class="sub">Triple Creek hasn't answered anything quite like that publicly. In the full version, gaps like this get flagged for your team to fill so the tool keeps getting smarter.</div></div>`;
+  if(closest){
+    html+=`<div class="related"><div class="related-label">Closest thing I found</div>
+      <div class="rel-item" data-i="${closest._i}"><div class="rel-q">${esc(closest.question)}</div><div class="rel-a">${esc(closest.answer)}</div></div></div>`;
+  }
+  result.innerHTML=html;
+  wireResult(null);
+}
+
+function wireResult(top){
+  const cb=$("#copyBtn");
+  if(cb&&top) cb.onclick=()=>{
+    try{ if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(top.answer);
+      else { const ta=document.createElement("textarea");ta.value=top.answer;document.body.appendChild(ta);ta.select();document.execCommand("copy");ta.remove(); } }catch(e){}
+    cb.innerHTML=SVG_COPY+" Copied";setTimeout(()=>cb.innerHTML=SVG_COPY+" Copy",1400);
+  };
+  document.querySelectorAll(".rel-item").forEach(el=>{el.onclick=()=>{const p=DATA.pairs[+el.dataset.i];if(!p)return;$("#q").value=p.question;doAsk();window.scrollTo({top:0,behavior:"smooth"});};});
+}
+
+let pendingQuery=null;
+function nudge(){const c=$("#askCard");c.classList.remove("shake");void c.offsetWidth;c.classList.add("shake");$("#q").focus();}
+async function doAsk(){
+  const q=$("#q").value.trim();
+  if(!q){nudge();return;}
+  $("#ocrNote").classList.add("hidden");
+  lastQuery=q;
+  // If the AI is still loading (and hasn't failed), wait for it rather than showing a
+  // lexical answer that would visibly change once the model arrives.
+  if(!semReady && !TCRSemantic.isFailed()){
+    pendingQuery=q;
+    result.innerHTML=`<div class="thinking"><span class="spinner"></span>Getting the AI ready, one moment…</div>`;
+    return;
+  }
+  pendingQuery=null;
+  result.innerHTML=`<div class="thinking"><span class="spinner"></span>${semReady?"Reading past guest conversations…":"Searching…"}</div>`;
+  let vec=null;
+  if(semReady){ try{vec=await TCRSemantic.embed(q);}catch(e){} }
+  if(q!==lastQuery) return; // superseded by a newer query
+  const r=TCR.rank(q,vec);
+  if(!r.top||r.band==="none") renderNoMatch(q,r); else renderAnswer(q,r);
+}
+
+/* screenshot OCR */
+function showOcr(m){$("#ocrNote").classList.remove("hidden");$("#ocrText").textContent=m;}
+function cleanOCR(t){
+  return (t||"").split(/\n+/).map(l=>l.trim())
+    .filter(l=>l && !/^(reply|like[ds]?|follow(ing)?|verified|more|author|see translation|view( all)?( \d+)? repl(y|ies)|\d+\s*(likes?|repl(y|ies)|[wdhmy])|·+)$/i.test(l))
+    .join(" ").replace(/@\w[\w.]*/g," ").replace(/\b\d+\s*(likes?|repl(y|ies)|[wdh])\b/gi," ")
+    .replace(/\s+/g," ").trim();
+}
+async function handleImage(file){
+  if(!file)return;
+  showOcr("Reading screenshot…");
+  try{
+    if(!window.Tesseract){
+      await new Promise((ok,err)=>{const s=document.createElement("script");s.src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js";s.onload=ok;s.onerror=()=>err(new Error("cdn"));document.head.appendChild(s);});
+    }
+    const {data}=await Tesseract.recognize(file,"eng");
+    const text=cleanOCR(data.text||"");
+    if(text){$("#q").value=text;showOcr("Read from your screenshot — edit if needed, then press Ask.");$("#q").focus();}
+    else showOcr("Couldn't read that image, try pasting the text.");
+  }catch(e){showOcr("Couldn't load the screenshot reader, try pasting the text instead.");}
+}
+
+/* wiring */
+$("#askBtn").onclick=doAsk;
+$("#q").addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();doAsk();}});
+$("#uploadBtn").onclick=()=>$("#fileInput").click();
+$("#fileInput").onchange=e=>handleImage(e.target.files[0]);
+const card=$("#askCard");
+["dragenter","dragover"].forEach(ev=>card.addEventListener(ev,e=>{e.preventDefault();card.classList.add("drag");}));
+["dragleave","drop"].forEach(ev=>card.addEventListener(ev,e=>{e.preventDefault();card.classList.remove("drag");}));
+card.addEventListener("drop",e=>{const f=e.dataTransfer.files[0];if(f&&f.type.startsWith("image/"))handleImage(f);});
+window.addEventListener("paste",e=>{const it=[...(e.clipboardData?.items||[])].find(i=>i.type.startsWith("image/"));if(it)handleImage(it.getAsFile());});
+
+const EXAMPLES=["Can I bring my dog?","How much per night?","Is it like Paws Up?","What is there to do?","Are there bears?","Do you take allergies?"];
+function status(dot,txt){$("#statusDot").className="dot "+dot;$("#statusText").textContent=txt;}
+
+fetch("data.json?v="+Date.now()).then(r=>r.json()).then(d=>{
+  DATA=d; TCR.buildIndex(d.pairs);
+  // examples
+  const ex=$("#examples");
+  EXAMPLES.forEach(t=>{const b=document.createElement("button");b.className="chip";b.textContent=t;b.onclick=()=>{$("#q").value=t;doAsk();};ex.appendChild(b);});
+  status("loading","warming up…");
+  $("#firstload").classList.remove("hidden");
+  // load semantic model (non-blocking; lexical works meanwhile)
+  TCRSemantic.onProgress(p=>status("loading","loading AI "+p+"%"));
+  TCRSemantic.onReady(async ok=>{
+    if(ok){
+      // Safety net: if answers weren't pre-embedded (data.json rebuilt without embed.mjs),
+      // embed them in-browser so semantic search still works.
+      if(DATA.pairs.length && !DATA.pairs[0].qvec){
+        status("loading","embedding answers…");
+        for(let i=0;i<DATA.pairs.length;i++){
+          const p=DATA.pairs[i];
+          p.qvec=await TCRSemantic.embed(p.question);
+          p.avec=await TCRSemantic.embed(p.question+" "+p.answer);
+        }
+        TCR.buildIndex(DATA.pairs);
+      }
+    }
+    semReady=ok;
+    $("#firstload").classList.add("hidden");
+    status(ok?"ready":"klex", ok?"Smart answers ready":"Keyword search ready");
+    // run whatever the user asked while we were loading (or upgrade what's on screen)
+    if(pendingQuery){ pendingQuery=null; doAsk(); }
+    else if(ok && lastQuery){ doAsk(); }
+  });
+  TCRSemantic.load();
+}).catch(()=>{
+  status("klex","offline");
+  result.innerHTML=`<div class="nomatch"><div class="big">Couldn't load the answer library</div><div class="sub">Please refresh the page. If it keeps happening, the data file may still be uploading.</div></div>`;
+});
+</script>
+</body>
+</html>
